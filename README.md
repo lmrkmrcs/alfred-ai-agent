@@ -2,6 +2,12 @@
 
 An **AI agent with custom tools and live web search**, built with [smolagents](https://github.com/huggingface/smolagents) and a Gradio chat UI. Created for the **Hugging Face AI Agents course** as our group mini project for **SV40503 Artificial Intelligence** (Universiti Malaysia Sabah, Semester 1 2025/2026).
 
+## 🖥️ The interface
+
+![Alfred chat interface](screenshots/01_interface.png)
+
+*The Gradio chat UI — capabilities are listed up front, and the example prompts each exercise a different tool: web search, the calculator, current time, and weather.*
+
 ## 🧠 What Alfred can do
 
 Alfred is a `CodeAgent` that *reasons in code* — it decides which tool to call, runs it, and composes the answer:
